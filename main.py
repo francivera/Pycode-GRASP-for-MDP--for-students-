@@ -1,3 +1,4 @@
+
 from structure import instance, solution
 from algorithms import grasp
 import random
